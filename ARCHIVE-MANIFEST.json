@@ -1,0 +1,31 @@
+{
+  "name": "BMSFishingMinigame",
+  "repo": "BMSFishingMinigame",
+  "version": "1.0.1",
+  "live": true,
+  "artifact": "artifacts/BMSFishingMinigame.jar",
+  "sha256": "ffcc0c8be88bcb1995f61d327f85ef303b95a313dd623cdacf2e367db005d26b",
+  "source_root": null,
+  "source_files": [
+    {
+      "class": "bms/fishing/BMSFishingMinigame",
+      "source": "G:\\BMS_Dungeon_Install_26_2_2026_10_30\\fishing_minigame_20261126\\src\\bms\\fishing\\BMSFishingMinigame.java",
+      "sha256": "55cec0fdeff203ea23bd3cc5e8259bf53c66506e362bcf568957830f7deef86c",
+      "alternatives": []
+    },
+    {
+      "class": "bms/fishing/NativeGameHook",
+      "source": "G:\\BMS_Dungeon_Install_26_2_2026_10_30\\fishing_minigame_20261126\\src\\bms\\fishing\\NativeGameHook.java",
+      "sha256": "c09952c3d32ef70a8c1afe97bafa840b5d829b423a4be3f7fa73e0e435c913dd",
+      "alternatives": []
+    }
+  ],
+  "classes_without_located_source": [],
+  "matching_local_jars": [
+    "G:\\CodexWork\\battlepass-new-20261202\\live-before\\plugins\\BMSFishingMinigame.jar",
+    "G:\\BMS_Dungeon_Install_26_2_2026_10_30\\fishing_minigame_20261126\\test-server\\plugins\\BMSFishingMinigame.jar",
+    "G:\\BMS_Dungeon_Install_26_2_2026_10_30\\fishing_minigame_20261126\\staging\\plugins\\BMSFishingMinigame.jar"
+  ],
+  "source_build_match": "not rebuilt; exact server artifact archived separately",
+  "binary_omitted_secret_files": []
+}

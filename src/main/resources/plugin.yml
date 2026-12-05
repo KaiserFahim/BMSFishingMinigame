@@ -1,0 +1,17 @@
+name: BMSFishingMinigame
+version: 1.0.1
+main: bms.fishing.BMSFishingMinigame
+api-version: '26.2'
+depend:
+- PyroFishingPro
+- CustomFishing
+softdepend:
+- BMSFishingBaits
+- KratosPRO
+commands:
+  bmsfishinggame:
+    description: Inspect or reload the BMS fishing catch minigame.
+    permission: bms.fishing.minigame.admin
+permissions:
+  bms.fishing.minigame.admin:
+    default: op
